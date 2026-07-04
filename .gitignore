@@ -1,0 +1,26 @@
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Generated PDFs for application documents
+cv.pdf
+cv_research.pdf
+cover_letter_phd.pdf
+
+# Source/application documents not related to the core project
+cv
+cv.tex
+cv_research.tex
+cover_letter_phd.tex
+rapport.md
+roadmap.md
+outputs/
+dataset_video1/colmap/database.db
+*.db
+*.ckpt
+*.tfevents.*
